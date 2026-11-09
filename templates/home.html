@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Support System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#f4f8fc;
+        }
+
+        nav{
+            background:#0f172a;
+            color:white;
+            padding:20px 60px;
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav h2{
+            color:#60a5fa;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        .hero{
+            height:80vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            flex-direction:column;
+
+            background:linear-gradient(
+                135deg,
+                #e0f2fe,
+                #f8fafc
+            );
+        }
+
+        .hero h1{
+            font-size:50px;
+            color:#0f172a;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:20px;
+            max-width:700px;
+            margin-bottom:30px;
+            color:#475569;
+        }
+
+        .buttons a{
+            padding:14px 30px;
+            text-decoration:none;
+            border-radius:8px;
+            margin:10px;
+            display:inline-block;
+        }
+
+        .login-btn{
+            background:#2563eb;
+            color:white;
+        }
+
+        .register-btn{
+            background:white;
+            color:#2563eb;
+            border:2px solid #2563eb;
+        }
+
+        .services{
+            padding:60px;
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            text-align:center;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+            color:#2563eb;
+        }
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Student Support Hub</h2>
+
+    <div>
+        <a href="/">Home</a>
+        <a href="#services">Services</a>
+        <a href="/login">Login</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <h1>Supporting Student Success</h1>
+
+    <p>
+        Book appointments, access wellbeing resources,
+        and get academic support all in one place.
+    </p>
+
+    <div class="buttons">
+        <a href="/login" class="login-btn">Login</a>
+
+        <a href="/login" class="register-btn">
+            Get Started
+        </a>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <div class="card">
+        <h3>📅 Appointments</h3>
+        <p>Schedule meetings with support advisors.</p>
+    </div>
+
+    <div class="card">
+        <h3>📚 Resources</h3>
+        <p>Access study and academic materials.</p>
+    </div>
+
+    <div class="card">
+        <h3>🧠 Wellbeing</h3>
+        <p>Find mental health and wellbeing services.</p>
+    </div>
+
+    <div class="card">
+        <h3>💬 Support</h3>
+        <p>Contact student support staff directly.</p>
+    </div>
+
+</section>
+
+<footer>
+    Student Support System © 2026
+</footer>
+
+</body>
+</html>
