@@ -318,6 +318,18 @@ Unit Testing
 Author
 
 
+References 
+1.	Flask Documentation. (2026). Flask Web Development Documentation. Available at: https://flask.palletsprojects.com/en/stable/ Accessed on the 20/11/2026.
+2.	MongoDB Documentation. (2026). MongoDB Atlas Documentation. Available at: https://www.mongodb.com/docs/atlas/ Accessed on the 22/11/2026.
+3.	SQLite Documentation. (2026). SQLite Documentation. Available at https://www.sqlite.org/docs.html Accessed on the 25/11/2026.
+4.	Flask-Bcrypt Documentation. (2026). Flask_Bcrypt Documentation. Available at: https://flask-bcrypt.readthedocs.io/en/1.0.1/  Accessed on 01/12/2026.
+5.	OWASP Foundation. (2025). OWASP Top 10 Web Application Security Risks. Available at: https://top10.owasp.org/2025/  Accessed on 23/11/2026.
+6.	Bootstrap Team. (2026). Bootstrap 5 Documentation. Available at: https://getbootstrap.com/docs/5.3/getting-started/introduction/ Accessed on 02/12/2026.
+7.	GitHub Docs.(2026). GitHub Documentation. Available at: https://docs.github.com/en Accessed on 29/11/2026.
+8.	I used Microsoft Copilot to suggest ways to break the assessment into smaller tasks. I created and completed all work myself.
+
+
+
 Mannety Mowa
 Student ID: 2305046
 MSc Data Science and Artificial Intelligence 
