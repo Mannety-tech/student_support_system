@@ -578,6 +578,23 @@ def update_ticket(ticket_id, status):
     return redirect("/staff_dashboard")
 
 
+@app.route("/check_mongodb")
+def check_mongodb():
+
+    try:
+        students.find_one()
+        return "MongoDB Connected"
+
+    except Exception as e:
+        return str(e), 500
+
+
+@app.route("/test_ticket")
+def test_ticket():
+
+    return "Ticket Route Working"
+
+
 # ACADEMIC SUPPORT
 
 @app.route("/academic_support")
