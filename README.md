@@ -195,17 +195,10 @@ to reduce security risk.
 System Architecture
 Architecture Diagram
 
+![alt text](image.png)
 
 
 
-to reduce security risk.
-
-System Architecture
-Architecture Diagram
-
-Insert Architecture Diagram Here
-
-images/system_architecture.png
 
 Trust Boundary Diagram
 
