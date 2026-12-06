@@ -210,29 +210,32 @@ password: MynewAdmin123!
 System Architecture
 Architecture Diagram
 
-![alt text](image-1.png)
+![System Architecture](image-1.png)
 
 
 
 Trust Boundary Diagram 
 
-![alt text](image.png)
+![Trust boundary diagram](image.png)
 
 
 Home page screenshots 
-![alt text](<Screenshot 2026-12-06 030522-1.png>)
+![Home page](<Screenshot 2026-12-06 030522-1.png>)
 
 Student Dashboard 
-![alt text](<Screenshot 2026-12-06 030138-1.png>)
+![Student Screeshot](<Screenshot 2026-12-06 030138-1.png>)
 
 Admin Dashboard
-![alt text](<Screenshot 2026-12-06 030413-1.png>)
+![Admin Screenshot](<Screenshot 2026-12-06 030413-1.png>)
 
 Staff Dashboard
-![alt text](<Screenshot 2026-12-06 030238-1.png>)
+![Staff Screenshot](<Screenshot 2026-12-06 030238-1.png>)
 
 Services
-![alt text](<Screenshot 2026-12-06 030535-1.png>)
+![Services screenshot](<Screenshot 2026-12-06 030535-1.png>)
+
+Commit history on github 
+![commit history](<Screenshot 2026-12-06 192011.png>)
 
 
 Testing 
