@@ -192,6 +192,21 @@ MongoDB Atlas
 
 to reduce security risk.
 
+Demo Accounts Logins
+
+Student 
+1234@leedstrinity.ac.uk
+pawword: Student123!
+
+Staff 
+123456@leedstrinity.ac.uk
+password: Staff123!
+
+Admin
+2305046@leedstrinity.ac.uk
+password: MynewAdmin123!
+
+
 System Architecture
 Architecture Diagram
 
