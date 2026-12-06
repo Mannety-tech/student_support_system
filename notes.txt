@@ -1,0 +1,6 @@
+mannetymowa54_db_user
+
+BdncPZq1ZGg6WU11
+
+
+mongodb+srv://mannetymowa54_db_user:BdncPZq1ZGg6WU11@studentsupportsystemdat.545kyrj.mongodb.net/

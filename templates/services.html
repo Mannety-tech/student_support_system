@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Support Services</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #f4f8fc;
+        }
+
+        /* Navigation */
+
+        nav{
+            background-color: #0f172a;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2{
+            color: #60a5fa;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover{
+            color: #60a5fa;
+        }
+
+        /* Header */
+
+        .header{
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+        }
+
+        .header h1{
+            color: #003366;
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .header p{
+            color: #555;
+            font-size: 18px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* Services */
+
+        .services{
+            padding: 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card{
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-5px);
+        }
+
+        .card h3{
+            color: #003366;
+            margin-bottom: 15px;
+        }
+
+        .card p{
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+
+        footer{
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Student Support Hub</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/services">Services</a>
+            <a href="/login">Student Login</a>
+            <a href="/staff">Staff</a>
+            <a href="/admin">Admin</a>
+        </div>
+    </nav>
+
+    <section class="header">
+
+        <h1>Student Support Services</h1>
+
+        <p>
+            Explore the services available to support your academic,
+            personal and professional success throughout your university journey.
+        </p>
+
+    </section>
+
+    <section class="services">
+
+        <div class="card">
+            <h3>🎫 Support Ticket Management</h3>
+            <p>
+                Submit support requests and track their progress
+                from submission through to resolution.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Appointment Booking</h3>
+            <p>
+                Schedule appointments with academic advisors,
+                support officers and student wellbeing teams.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI Support Assistant</h3>
+            <p>
+                Receive instant answers to frequently asked questions
+                using the integrated AI chatbot.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Academic Support</h3>
+            <p>
+                Access study resources, assignment guidance,
+                learning support and academic development materials.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Wellbeing Services</h3>
+            <p>
+                Connect with wellbeing services, counselling support
+                and student mental health resources.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📢 University Announcements</h3>
+            <p>
+                Stay informed about deadlines, events,
+                policy updates and important notices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ Feedback System</h3>
+            <p>
+                Share feedback on support services and help
+                improve the student experience.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>👥 Staff Assistance</h3>
+            <p>
+                Communicate directly with support staff
+                for specialised advice and assistance.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Student Support System | Developed by Mannety Mowa
+    </footer>
+
+</body>
+
+</html>

@@ -1,129 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Support System - Login</title>
+    <title>Student Support Dashboard</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
 
     <style>
-
-        body{
-            background: #f4f7fc;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+        body {
+            background-color: #f4f6f9;
         }
 
-        .login-card{
-            width: 100%;
-            max-width: 450px;
-            background: white;
-            padding: 40px;
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .dashboard-card {
+            border: none;
             border-radius: 15px;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            height: 100%;
         }
 
-        .system-title{
-            text-align:center;
-            margin-bottom:25px;
-            color:#0d6efd;
+        .dashboard-card:hover {
+            transform: translateY(-5px);
         }
 
-        .btn-login{
-            width:100%;
+        .stats-card {
+            text-align: center;
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            font-weight: bold;
+            transition: 0.3s;
         }
 
+        .stats-card:hover {
+            transform: scale(1.03);
+        }
+
+        .stats-card h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .stats-link {
+            text-decoration: none;
+        }
     </style>
-
 </head>
+
 <body>
 
-<div class="login-card">
+    <!-- Navigation -->
 
-    <h2 class="system-title">
-        Student Support System
-    </h2>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
 
-    <p class="text-center text-muted">
-        Please sign in to access your account
-    </p>
+            <span class="navbar-brand">
+                Student Support System
+            </span>
 
-    <form method="POST">
+            <a href="/logout" class="btn btn-light">
+                Logout
+            </a>
 
-        <!-- Future CSRF Token -->
-        <!-- {{ csrf_token }} -->
-
-        <div class="mb-3">
-            <label class="form-label">
-                Email Address
-            </label>
-
-            <input
-                type="email"
-                class="form-control"
-                name="username"
-                placeholder="Enter your university email"
-                required>
         </div>
+    </nav>
 
-        <div class="mb-3">
-            <label class="form-label">
-                Password
-            </label>
+    <div class="container mt-4">
 
-            <input
-                type="password"
-                class="form-control"
-                name="password"
-                placeholder="Enter your password"
-                required>
-        </div>
+        <!-- Welcome Section -->
 
-        <div class="mb-3 form-check">
+        <div class="alert alert-info">
 
-            <input
-                type="checkbox"
-                class="form-check-input"
-                id="remember">
+            <h4>
+                Welcome, {{ session.full_name }}
+            </h4>
 
-            <label
-                class="form-check-label"
-                for="remember">
-
-                Remember Me
-
-            </label>
+            <p class="mb-0">
+                Manage your support requests and university services.
+            </p>
 
         </div>
 
-        <button
-            type="submit"
-            class="btn btn-primary btn-login">
+        <!-- Ticket Statistics -->
 
-            Sign In
+        <div class="row mb-4">
 
-        </button>
+            <div class="col-md-4">
 
-    </form>
+                <a href="/my_tickets" class="stats-link">
 
-    <div class="text-center mt-3">
+                    <div class="stats-card bg-success">
 
-        <a href="/forgot-password">
-            Forgot Password?
-        </a>
+                        <h2>{{ open_count }}</h2>
+
+                        <p>Open Tickets</p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <a href="/my_tickets" class="stats-link">
+
+                    <div class="stats-card bg-warning text-dark">
+
+                        <h2>{{ pending_count }}</h2>
+
+                        <p>Pending Tickets</p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <a href="/my_tickets" class="stats-link">
+
+                    <div class="stats-card bg-primary">
+
+                        <h2>{{ resolved_count }}</h2>
+
+                        <p>Resolved Tickets</p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Main Features -->
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h4>Create Ticket</h4>
+
+                        <p>
+                            Submit a new support request to staff.
+                        </p>
+
+                        <a href="/create_ticket"
+                           class="btn btn-primary">
+                            Open
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h4>My Tickets</h4>
+
+                        <p>
+                            View and track all submitted tickets.
+                        </p>
+
+                        <a href="/my_tickets"
+                           class="btn btn-success">
+                            View Tickets
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h4>AI Assistant</h4>
+
+                        <p>
+                            Get instant answers to student support questions.
+                        </p>
+
+                        <a href="/ai_assistant"
+                           class="btn btn-info">
+                            Chat Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h4>Feedback</h4>
+
+                        <p>
+                            Submit feedback on university services.
+                        </p>
+
+                        <a href="/feedback"
+                           class="btn btn-warning">
+                            Give Feedback
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h4>Knowledge Base</h4>
+
+                        <p>
+                            Access FAQs, guides and student resources.
+                        </p>
+
+                        <a href="/knowledge_base"
+                           class="btn btn-secondary">
+                            Browse
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h4>Profile</h4>
+
+                        <p>
+                            Manage your personal information.
+                        </p>
+
+                        <a href="/profile"
+                           class="btn btn-dark">
+                            View Profile
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Announcements -->
+
+        <div class="card dashboard-card mt-5">
+
+            <div class="card-body">
+
+                <h4>University Announcements</h4>
+
+                <ul>
+                    <li>Exam registration opens next week.</li>
+                    <li>Library available 24/7 during revision period.</li>
+                    <li>Student wellbeing workshops available.</li>
+                    <li>Academic support sessions every Wednesday.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Recent Activity -->
+
+        <div class="card dashboard-card mt-4">
+
+            <div class="card-body">
+
+                <h4>Recent Activity</h4>
+
+                <ul>
+                    <li>Support ticket submitted.</li>
+                    <li>Ticket status updated.</li>
+                    <li>Feedback submitted.</li>
+                </ul>
+
+            </div>
+
+        </div>
 
     </div>
-
-    <hr>
-
-    <div class="text-center text-muted">
-        Secure access to Student Support Services
-    </div>
-
-</div>
 
 </body>
 </html>
+

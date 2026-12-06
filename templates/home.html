@@ -1,174 +1,269 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Student Support System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Support Hub</title>
 
     <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-            font-family:Arial,sans-serif;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
         }
 
-        body{
-            background:#f4f8fc;
+        body {
+            background: #f4f8fc;
         }
 
-        nav{
-            background:#0f172a;
-            color:white;
-            padding:20px 60px;
-
-            display:flex;
-            justify-content:space-between;
-            align-items:center;
+        /* Navigation */
+        nav {
+            background: #0f172a;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
 
-        nav h2{
-            color:#60a5fa;
+        nav h2 {
+            color: #60a5fa;
         }
 
-        nav a{
-            color:white;
-            text-decoration:none;
-            margin-left:20px;
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
         }
 
-        .hero{
-            height:80vh;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            text-align:center;
-            flex-direction:column;
+        nav ul li {
+            margin-left: 25px;
+        }
 
-            background:linear-gradient(
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            color: #60a5fa;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+
+            background: linear-gradient(
                 135deg,
                 #e0f2fe,
                 #f8fafc
             );
         }
 
-        .hero h1{
-            font-size:50px;
-            color:#0f172a;
-            margin-bottom:20px;
+        .hero h1 {
+            font-size: 60px;
+            color: #0f172a;
+            margin-bottom: 20px;
         }
 
-        .hero p{
-            font-size:20px;
-            max-width:700px;
-            margin-bottom:30px;
-            color:#475569;
+        .hero p {
+            max-width: 800px;
+            font-size: 22px;
+            color: #475569;
+            margin-bottom: 40px;
         }
 
-        .buttons a{
-            padding:14px 30px;
-            text-decoration:none;
-            border-radius:8px;
-            margin:10px;
-            display:inline-block;
+        /* Login Buttons */
+        .button-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
-        .login-btn{
-            background:#2563eb;
-            color:white;
+        .btn {
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 8px;
+            font-weight: bold;
+            color: white;
+            transition: 0.3s ease;
         }
 
-        .register-btn{
-            background:white;
-            color:#2563eb;
-            border:2px solid #2563eb;
+        .btn:hover {
+            transform: translateY(-3px);
         }
 
-        .services{
-            padding:60px;
-            display:grid;
-            grid-template-columns:repeat(4,1fr);
-            gap:20px;
+        .btn-student {
+            background-color: #003366;
         }
 
-        .card{
-            background:white;
-            padding:30px;
-            border-radius:10px;
-            text-align:center;
-            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        .btn-staff {
+            background-color: #198754;
         }
 
-        .card h3{
-            margin-bottom:10px;
-            color:#2563eb;
+        .btn-admin {
+            background-color: #212529;
         }
 
-        footer{
-            background:#0f172a;
-            color:white;
-            text-align:center;
-            padding:20px;
+        /* Services Section */
+        .services {
+            padding: 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #003366;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #475569;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .button-container {
+                flex-direction: column;
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .btn {
+                text-align: center;
+            }
+
+            .card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
         }
     </style>
 </head>
 
 <body>
 
-<nav>
-    <h2>Student Support Hub</h2>
+    <!-- Navigation -->
+    <nav>
+        <h2>Student Support Hub</h2>
 
-    <div>
-        <a href="/">Home</a>
-        <a href="#services">Services</a>
-        <a href="/login">Login</a>
-    </div>
-</nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="/login">Student Login</a></li>
+            <li><a href="/login">Staff Login</a></li>
+            <li><a href="/login">Admin Login</a></li>
+        </ul>
+    </nav>
 
-<section class="hero">
+    <!-- Hero Section -->
+    <section class="hero">
 
-    <h1>Supporting Student Success</h1>
+        <h1>Supporting Student Success</h1>
 
-    <p>
-        Book appointments, access wellbeing resources,
-        and get academic support all in one place.
-    </p>
+        <p>
+            Access academic support, wellbeing resources,
+            appointments, AI assistance, feedback systems,
+            and student support services through one
+            easy-to-use platform.
+        </p>
 
-    <div class="buttons">
-        <a href="/login" class="login-btn">Login</a>
+        <div class="button-container">
 
-        <a href="/login" class="register-btn">
-            Get Started
-        </a>
-    </div>
+            <a href="/login" class="btn btn-student">
+                Student Login
+            </a>
+
+            <a href="/login" class="btn btn-staff">
+                Staff Login
+            </a>
+
+            <a href="/login" class="btn btn-admin">
+                Admin Login
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+
+    <a href="/academic_support" class="card">
+        <h3>Academic Support</h3>
+        <p>Access tutoring, revision resources, academic guidance and workshops.</p>
+    </a>
+
+    <a href="/wellbeing_services" class="card">
+        <h3>Wellbeing Services</h3>
+        <p>Access counselling, wellbeing resources and student welfare support.</p>
+    </a>
+
+    <a href="/ai_assistant" class="card">
+        <h3>AI Assistance</h3>
+        <p>Receive instant answers and support for common student questions.</p>
+    </a>
+
+    <a href="/feedback" class="card">
+        <h3>Feedback System</h3>
+        <p>Submit feedback and help improve the student experience.</p>
+    </a>
 
 </section>
 
-<section class="services" id="services">
-
-    <div class="card">
-        <h3>📅 Appointments</h3>
-        <p>Schedule meetings with support advisors.</p>
-    </div>
-
-    <div class="card">
-        <h3>📚 Resources</h3>
-        <p>Access study and academic materials.</p>
-    </div>
-
-    <div class="card">
-        <h3>🧠 Wellbeing</h3>
-        <p>Find mental health and wellbeing services.</p>
-    </div>
-
-    <div class="card">
-        <h3>💬 Support</h3>
-        <p>Contact student support staff directly.</p>
-    </div>
-
-</section>
-
-<footer>
-    Student Support System © 2026
-</footer>
+    <!-- Footer -->
+    <footer>
+        © 2026 Student Support System | Built by Mannety Mowa
+    </footer>
 
 </body>
 </html>
