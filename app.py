@@ -12,7 +12,11 @@ bcrypt = Bcrypt(app)
 MAX_ATTEMPTS = 5
 
 
-# DATABASE CONNECTION
+# DATABASE CONNECTION FUNCTION
+# Establishes a connection to the SQLite database.
+# Uses sqlite3. Row to allow columns to be accessed by name.
+# Returns the active database connection object.
+
 
 def get_db_connection():
     conn = sqlite3.connect("database.db")
