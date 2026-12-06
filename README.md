@@ -195,59 +195,29 @@ to reduce security risk.
 System Architecture
 Architecture Diagram
 
+![alt text](image-1.png)
+
+
+
+Trust Boundary Diagram 
+
 ![alt text](image.png)
 
 
+Home page screenshots 
+![alt text](<Screenshot 2026-12-06 030522-1.png>)
 
-
-Trust Boundary Diagram
-
-Insert Trust Boundary Diagram Here
-
-images/trust_boundary.png
-
-User Interface Screenshots
-Home Page
-
-Insert Screenshot
-
-screenshots/homepage.png
-
-Student Dashboard
-
-Insert Screenshot
-
-screenshots/student_dashboard.png
-
-Staff Dashboard
-
-Insert Screenshot
-
-screenshots/staff_dashboard.png
+Student Dashboard 
+![alt text](<Screenshot 2026-12-06 030138-1.png>)
 
 Admin Dashboard
+![alt text](<Screenshot 2026-12-06 030413-1.png>)
 
-Insert Screenshot
+Staff Dashboard
+![alt text](<Screenshot 2026-12-06 030238-1.png>)
 
-screenshots/admin_dashboard.png
-
-Manage Users
-
-Insert Screenshot
-
-screenshots/manage_users.png
-
-Reports
-
-Insert Screenshot
-
-screenshots/reports.png
-
-Announcements
-
-Insert Screenshot
-
-screenshots/announcements.png
+Services
+![alt text](<Screenshot 2026-12-06 030535-1.png>)
 
 
 Testing 
